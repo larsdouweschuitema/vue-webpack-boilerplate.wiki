@@ -1,1 +1,1 @@
-Welcome to the vue-webpack-boilerplate wiki!
+A boilerplate for Vue using Webpack targeted towards projects of any size.
